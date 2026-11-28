@@ -1,0 +1,134 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  BUYER
+  SELLER
+  ADMIN
+}
+
+enum ProjectStatus {
+  DRAFT
+  ACTIVE
+  PAUSED
+  ARCHIVED
+}
+
+enum AssetCategory {
+  MODEL_3D
+  ENVIRONMENT
+  MATERIAL
+  HDRI
+}
+
+enum LicenseType {
+  PERSONAL
+  COMMERCIAL
+}
+
+enum OrderStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  fullName     String   @map("full_name")
+  role         UserRole @default(BUYER)
+  avatarUrl    String?  @map("avatar_url")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  projects     Project[]
+  assets       Asset[]
+  orders       Order[]
+  reviews      Review[]
+
+  @@map("users")
+}
+
+model Project {
+  id          String        @id @default(uuid())
+  ownerId     String        @map("owner_id")
+  title       String
+  description String?
+  status      ProjectStatus @default(DRAFT)
+  sceneConfig Json?         @map("scene_config")
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+
+  owner       User          @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@map("projects")
+}
+
+model Asset {
+  id           String        @id @default(uuid())
+  sellerId     String        @map("seller_id")
+  title        String
+  description  String?
+  category     AssetCategory
+  price        Decimal       @db.Decimal(10, 2)
+  fileUrl      String        @map("file_url")
+  thumbnailUrl String?       @map("thumbnail_url")
+  isPublished  Boolean       @default(false) @map("is_published")
+  createdAt    DateTime      @default(now()) @map("created_at")
+  updatedAt    DateTime      @updatedAt @map("updated_at")
+
+  seller       User          @relation(fields: [sellerId], references: [id], onDelete: Cascade)
+  orderItems   OrderItem[]
+  reviews      Review[]
+
+  @@map("assets")
+}
+
+model Order {
+  id          String      @id @default(uuid())
+  buyerId     String      @map("buyer_id")
+  totalAmount Decimal     @map("total_amount") @db.Decimal(10, 2)
+  status      OrderStatus @default(PENDING)
+  createdAt   DateTime    @default(now()) @map("created_at")
+  updatedAt   DateTime    @updatedAt @map("updated_at")
+
+  buyer       User        @relation(fields: [buyerId], references: [id], onDelete: Cascade)
+  items       OrderItem[]
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id          String      @id @default(uuid())
+  orderId     String      @map("order_id")
+  assetId     String      @map("asset_id")
+  unitPrice   Decimal     @map("unit_price") @db.Decimal(10, 2)
+  licenseType LicenseType @default(PERSONAL) @map("license_type")
+
+  order       Order       @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  asset       Asset       @relation(fields: [assetId], references: [id], onDelete: Restrict)
+
+  @@map("order_items")
+}
+
+model Review {
+  id        String   @id @default(uuid())
+  assetId   String   @map("asset_id")
+  userId    String   @map("user_id")
+  rating    Int
+  comment   String?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  asset     Asset    @relation(fields: [assetId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([assetId, userId])
+  @@map("reviews")
+}

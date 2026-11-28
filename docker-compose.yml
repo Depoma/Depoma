@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: depoma-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: depoma_user
+      POSTGRES_PASSWORD: depoma_password
+      POSTGRES_DB: depoma_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - depoma_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U depoma_user -d depoma_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  depoma_pgdata:
