@@ -64,7 +64,7 @@ All engineering specifications and phase deliverables are structured into dedica
   - [`DATABASE_DESIGN.md`](./docs/phase-02-16-20-aban-diagrams-erd/DATABASE_DESIGN.md) — PostgreSQL schema, constraints, indexes, transactional locking, and `schema.prisma`.
   - [`ARCHITECTURE.md`](./docs/phase-02-16-20-aban-diagrams-erd/ARCHITECTURE.md) — Modular Monolith architecture, DAG module rules, live JWT check, and SaaS roadmap.
 * 📁 **[Phase 03: 21–24 Aban — Prototype, API Contracts & Hosting Plan](./docs/phase-03-21-24-aban-prototype-api-hosting/README.md)**
-  - [`PROTOTYPE_SPECIFICATION.md`](./docs/phase-03-21-24-aban-prototype-api-hosting/PROTOTYPE_SPECIFICATION.md) — Persian RTL design system and 8-frame clickable prototype blueprint.
+  - [`PROTOTYPE_SPECIFICATION.md`](./docs/phase-03-21-24-aban-prototype-api-hosting/PROTOTYPE_SPECIFICATION.md) — Complete Persian RTL MVP UI/UX design system and clickable Figma prototype blueprint.
   - [`API_SPECIFICATION.md`](./docs/phase-03-21-24-aban-prototype-api-hosting/API_SPECIFICATION.md) — 24 REST endpoints, request/response envelopes, and error codes.
   - [`HOSTING_PLAN.md`](./docs/phase-03-21-24-aban-prototype-api-hosting/HOSTING_PLAN.md) — Cloud provider evaluation, resource limits, and monthly cost estimates.
   - [`DEVELOPMENT_GUIDELINES.md`](./docs/phase-03-21-24-aban-prototype-api-hosting/DEVELOPMENT_GUIDELINES.md) — Coding standards, testing strategy, and Git workflow.
@@ -80,7 +80,7 @@ All engineering specifications and phase deliverables are structured into dedica
 * 📁 **[Phase 10: 1–3 Bahman — Final Verification & Submission](./docs/phase-10-1-3-bahman-final-verification/README.md)**
 
 > 🔗 **Interactive Figma Prototype:**  
-> `[]`
+> [View Interactive Figma Prototype](https://www.figma.com/proto/l33altIBDpeNtQwgTWphmq/Untitled?node-id=2-7343&p=f&t=DbYrSyfj1OfuoeVb-1&scaling=scale-down-width&content-scaling=fixed&page-id=2%3A4&starting-point-node-id=2%3A7343&show-proto-sidebar=1)
 
 ---
 

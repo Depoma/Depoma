@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Depoma Design Tokens — Authoritative from PROTOTYPE_SPECIFICATION.md v3.0
+   ========================================================================== */
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn Static";
+  src: url("../assets/fonts/Vazirmatn-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn Static";
+  src: url("../assets/fonts/Vazirmatn-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn Static";
+  src: url("../assets/fonts/Vazirmatn-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn Static";
+  src: url("../assets/fonts/Vazirmatn-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn Static";
+  src: url("../assets/fonts/Vazirmatn-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Typography */
+  --font-sans: "Vazirmatn", "Vazirmatn Static", "IRANSansX", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display-size: 24px;
+  --text-display-lh: 36px;
+  --text-section-size: 19px;
+  --text-section-lh: 28px;
+  --text-card-size: 16px;
+  --text-card-lh: 24px;
+  --text-body-size: 14px;
+  --text-body-lh: 22px;
+  --text-caption-size: 12px;
+  --text-caption-lh: 18px;
+  --text-metric-size: 28px;
+  --text-metric-lh: 36px;
+
+  /* Core Color Variables (Section 2.4) */
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F1F5F9;
+  --color-sidebar: #0F172A;
+  --color-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --color-sidebar-text: #CBD5E1;
+  --color-sidebar-muted: #94A3B8;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+
+  --color-border: #E2E8F0;
+  --color-border-input: #CBD5E1;
+
+  --color-brand: #1E40AF;
+  --color-brand-hover: #1E3A8A;
+  --color-brand-soft: #DBEAFE;
+
+  --color-success: #059669;
+  --color-success-hover: #047857;
+  --color-success-soft: #D1FAE5;
+
+  --color-warning: #D97706;
+  --color-warning-hover: #B45309;
+  --color-warning-soft: #FEF3C7;
+
+  --color-danger: #B91C1C;
+  --color-danger-hover: #991B1B;
+  --color-danger-soft: #FEE2E2;
+
+  --color-rose: #E11D48;
+  --color-rose-soft: #FFE4E6;
+
+  --color-info-soft: #EFF6FF;
+
+  /* Spacing Scale (4px base: 4, 8, 12, 16, 24, 32, 40, 48) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radii (Section 2.5) */
+  --radius-control: 8px;
+  --radius-card: 16px;
+  --radius-dialog: 16px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-raised: 0 10px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
+  --shadow-dialog: 0 20px 44px -12px rgba(15, 23, 42, 0.22);
+  --backdrop-overlay: rgba(15, 23, 42, 0.5);
+
+  /* Layout Geometry (Section 2.1) */
+  --sidebar-width: 264px;
+  --sidebar-collapsed-width: 76px;
+  --topbar-height: 64px;
+  --content-pad-y: 24px;
+  --content-pad-x: 32px;
+  --grid-gutter: 24px;
+}

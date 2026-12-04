@@ -55,3 +55,6 @@ pgdata/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local Figma HTML reference export
+depoma-html/

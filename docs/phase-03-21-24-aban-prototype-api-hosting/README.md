@@ -3,7 +3,7 @@
 **Work Plan Window:** 21–24 Aban 1405  
 **Planned Work:** Prepare the prototype, API list, technology choices, and hosting plan  
 **Submission Cutoff:** 24 Aban 1405 (23:59 IRST) | **Presentation 1:** 25–26 Aban 1405  
-**Status:** ✅ **Specifications Completed** *(⏳ External Figma URL Pending)*  
+**Status:** ✅ **Completed**  
 
 ---
 
@@ -25,7 +25,7 @@ This phase delivers the interface specifications, API contracts, infrastructure 
 
 ---
 
-## 3. Pending External Item for Presentation 1
+## 3. Interactive Figma Prototype Link
 
 * **Clickable Prototype URL (Figma):**  
-  The complete MVP screen inventory, geometry, typography, color tokens, reusable component variants, role/access states, responsive behavior, and interaction wiring are specified in [`PROTOTYPE_SPECIFICATION.md`](./PROTOTYPE_SPECIFICATION.md). The interactive prototype must be assembled in Figma using this blueprint; its public link can be added to the root [`README.md`](../../README.md) after creation.
+  [Open Depoma Interactive Prototype in Figma](https://www.figma.com/proto/l33altIBDpeNtQwgTWphmq/Untitled?node-id=2-7343&p=f&t=DbYrSyfj1OfuoeVb-1&scaling=scale-down-width&content-scaling=fixed&page-id=2%3A4&starting-point-node-id=2%3A7343&show-proto-sidebar=1) (also linked in the root [`README.md`](../../README.md)).
