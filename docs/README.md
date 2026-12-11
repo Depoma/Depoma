@@ -16,7 +16,7 @@ This documentation directory is organized into dedicated phase directories mappe
 | — | *[Presentation 1: Analysis and Design Review]* | *25–26 Aban* | *Formal 8-minute presentation + 4-minute defense (20 points)* | — |
 | **Phase 04** | 📁 **[`phase-04-27-aban-7-azar-setup-integration/`](./phase-04-27-aban-7-azar-setup-integration/README.md)** | **27 Aban–7 Azar** | Set up code, database, API, and the first UI-to-API integration. | ✅ **Implemented** |
 | **Phase 05** | 📁 **[`phase-05-8-14-azar-auth-core-workflow/`](./phase-05-8-14-azar-auth-core-workflow/README.md)** | **8–14 Azar** | Implement authentication, authorization, and the core workflow. | ✅ **Implemented** |
-| **Phase 06** | 📁 **[`phase-06-15-22-azar-test-and-demo/`](./phase-06-15-22-azar-test-and-demo/README.md)** | **15–22 Azar** | Test the integration and rehearse the demo. *(Phase 2 Submission Cutoff: 22 Azar at 23:59)* | ⏳ **Planned** |
+| **Phase 06** | 📁 **[`phase-06-15-22-azar-test-and-demo/`](./phase-06-15-22-azar-test-and-demo/README.md)** | **15–22 Azar** | Test the integration and rehearse the demo. *(Phase 2 Submission Cutoff: 22 Azar at 23:59)* | ✅ **Completed** |
 | — | *[Presentation 2: Development Progress Review]* | *23–24 Azar* | *Formal 7-minute demo + 5-minute defense (25 points)* | — |
 | **Phase 07** | 📁 **[`phase-07-25-azar-17-dey-must-have-features/`](./phase-07-25-azar-17-dey-must-have-features/README.md)** | **25 Azar–17 Dey** | Complete approved Must-Have features; target completion by 17 Dey. | ⏳ **Planned** |
 | **Phase 08** | 📁 **[`phase-08-18-24-dey-deploy-and-bug-fixes/`](./phase-08-18-24-dey-deploy-and-bug-fixes/README.md)** | **18–24 Dey** | Deploy, fix bugs, and test the main scenarios. | ⏳ **Planned** |
